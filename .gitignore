@@ -1,0 +1,16 @@
+# Local trace data and audit reports
+*.jsonl
+*.jsonl.gz
+held_in.txt
+trace-audit/
+audit-*/
+summary.json
+segments.csv
+issues.csv
+
+# Local environments
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
