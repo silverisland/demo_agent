@@ -4,6 +4,8 @@
 
 [评估规格书 v0.6.1](docs/EVALUATION_SPEC.md) · [组件回放](docs/REPLAY.md) · [批次接入与分级](docs/INPUTS.md) · [补充证据与复验](docs/EVIDENCE.md) · [训练数据审核](docs/EXPORTS.md)
 
+[LLM Judge 影子评估](docs/LLM_JUDGE.md#运行影子评估)使用单独的 `python3 -B -m agent_eval.judge` 命令。默认只预检证据，显式指定本机模型才推理。结果单独保存在 `agent_eval/judge/results/`，不发布正式标签。
+
 ## 快速运行
 
 ### M01–M06、M08 组件回放

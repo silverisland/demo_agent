@@ -1,0 +1,1 @@
+{"task_id":"shadow-demo","trial_index":1,"exp_id":"exp_1","event":"snapshot","payload":{"files_before":{"model.py":"def forward(base, slope):\n    return base\n"},"files_after":{"model.py":"def forward(base, slope):\n    return base + 0.2 * max(slope, 0.0)\n"}}}

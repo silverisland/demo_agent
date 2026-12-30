@@ -32,6 +32,8 @@
 
 ## 补采与标注
 
+[LLM-as-a-Judge 方案](LLM_JUDGE.md)中的候选记录不能直接传给 `--labels`。仅将经人工审定的结论合并到新的标签文件，保留原有标注和独立用例。
+
 补采与标注均为 JSONL。首条为 `--events` 的一行，后两条属于 `--labels`。树任务将 `trial_index` 换成 `node_id`。若有多个可用后继，闭环标签还应给出 `decision_node_id`。相同指标的冲突标签留待核验。
 
 ```jsonl
