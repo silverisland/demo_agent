@@ -1,0 +1,1 @@
+{"items":[{"tree_id":"t","node_id":"n_1_0","sibling_group_id":"root:d1","depth":1,"value":4.95,"global_advantage":0.0,"local_advantage":0.0,"advantage":0.0,"weight":1.0},{"tree_id":"t","node_id":"n_1_1","sibling_group_id":"root:d1","depth":1,"value":4.95,"global_advantage":0.0,"local_advantage":0.0,"advantage":0.0,"weight":1.0}],"is_zero_variance_group":true,"excluded_nodes":[]}

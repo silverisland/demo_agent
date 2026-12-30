@@ -1,0 +1,6 @@
+# Optional dependencies for python -m agent_eval.replay (Python >= 3.11).
+PyYAML
+numpy
+pandas
+torch
+transformers>=4.45,<5
